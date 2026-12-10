@@ -1,0 +1,82 @@
+      body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+        background: #77affd;
+        background: linear-gradient(
+          90deg,
+          rgba(119, 175, 253, 1) 0%,
+          rgba(56, 134, 251, 1) 100%
+        );
+      }
+      div {
+        margin: auto;
+        width: 343px;
+        background-color: white;
+        margin: 5em;
+        box-sizing: border-box;
+        border-radius: 20px;
+        min-height: 420px;
+        padding: 62px 38px 40px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      }
+      h3 {
+        text-align: center;
+        font-size: 16px;
+        color: #555;
+        margin-bottom: 30px;
+      }
+      span {
+        color: #3488f5;
+      }
+      form {
+        display: inline;
+      }
+      input::placeholder {
+        color: #777;
+        font-size: 13px;
+      }
+      input {
+        width: 100%;
+        height: 42px;
+        border: none;
+        border-bottom: 1px solid #75adff;
+        outline: none;
+        font-size: 13px;
+        color: #555;
+        margin-bottom: 18px;
+      }
+      input:focus {
+        border-bottom: 3px solid #75adff;
+      }
+      form button {
+        width: 100%;
+        height: 40px;
+        border: none;
+        background: linear-gradient(135deg, #72adff, #3184f5);
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 6px;
+      }
+      button:hover {
+        background: linear-gradient(135deg, #3184f5, #72adff);
+      }
+      a {
+        text-decoration: none;
+        display: flex;
+        margin-top: 10px;
+        font-weight: lighter;
+        justify-content: center;
+      }
+      .forgot {
+        color: #555;
+      }
+      .create-account {
+        color: #3184f5;
+      }
